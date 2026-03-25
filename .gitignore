@@ -1,0 +1,40 @@
+# ==============================================================================
+# DevContainer AI Agent Sandbox — .gitignore
+# ==============================================================================
+
+# Environment file (may contain API keys and secrets)
+.devcontainer/devcontainer.env
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE (not covered by devcontainer)
+.idea/
+*.swp
+*.swo
+
+# Docker
+.docker/
+
+# Playwright
+test-results/
+playwright-report/
+.playwright
+.playwright-cli
+
+# AI Skills
+.agents
+.claude
+
